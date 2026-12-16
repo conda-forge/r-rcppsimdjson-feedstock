@@ -3,7 +3,7 @@
 
 package:
   name: r-rcppsimdjson
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9ceac0fdf6764bc47904afdb1523886094c84d55af6b306116700fafd3fb7ea0
 
 build:
-  number: 0
+  number: 1
   # Win compile error
   # Checking windows to see if it passes. Uncomment the line if it fails.
   # skip: true  # [win]
